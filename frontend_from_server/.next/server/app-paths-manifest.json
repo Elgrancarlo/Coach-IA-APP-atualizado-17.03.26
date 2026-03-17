@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/models/route": "app/api/models/route.js",
+  "/api/threads/[threadId]/messages/route": "app/api/threads/[threadId]/messages/route.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/threads/[threadId]/route": "app/api/threads/[threadId]/route.js",
+  "/api/threads/route": "app/api/threads/route.js",
+  "/icon.png/route": "app/icon.png/route.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/api/threads/[threadId]/stream/route": "app/api/threads/[threadId]/stream/route.js",
+  "/calculadora/page": "app/calculadora/page.js",
+  "/coach/page": "app/coach/page.js",
+  "/history/page": "app/history/page.js",
+  "/page": "app/page.js",
+  "/personal-trainer/page": "app/personal-trainer/page.js",
+  "/objetivos/page": "app/objetivos/page.js",
+  "/receitas/page": "app/receitas/page.js",
+  "/termos/page": "app/termos/page.js"
+}

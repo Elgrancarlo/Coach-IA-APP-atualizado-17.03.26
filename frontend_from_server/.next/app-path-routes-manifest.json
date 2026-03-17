@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/models/route": "/api/models",
+  "/api/threads/[threadId]/messages/route": "/api/threads/[threadId]/messages",
+  "/api/auth/login/route": "/api/auth/login",
+  "/api/threads/[threadId]/route": "/api/threads/[threadId]",
+  "/api/threads/route": "/api/threads",
+  "/icon.png/route": "/icon.png",
+  "/robots.txt/route": "/robots.txt",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/api/threads/[threadId]/stream/route": "/api/threads/[threadId]/stream",
+  "/calculadora/page": "/calculadora",
+  "/coach/page": "/coach",
+  "/history/page": "/history",
+  "/page": "/",
+  "/personal-trainer/page": "/personal-trainer",
+  "/objetivos/page": "/objetivos",
+  "/receitas/page": "/receitas",
+  "/termos/page": "/termos"
+}
