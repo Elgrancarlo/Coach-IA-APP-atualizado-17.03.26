@@ -50,3 +50,13 @@ docs/
 
 # Clerk (pode conter segredos locais)
 frontend/.clerk/
+
+# Frontend from server (node_modules e builds grandes)
+frontend_from_server/node_modules/
+frontend_from_server/.next/
+frontend_from_server/.env.local
+frontend_from_server/.env
+frontend_from_server/.turbo/
+frontend_from_server/.vercel/
+frontend_from_server/.eslintcache
+frontend_from_server/*.tsbuildinfo

@@ -1,1 +1,0 @@
-self.__NEXT_FONT_MANIFEST='{"pages":{},"app":{"/var/www/fastapp/app/frontend/src/app/layout":["static/media/dc1a31dd116e0329-s.p.woff2","static/media/e807dee2426166ad-s.p.woff2"]},"appUsingSizeAdjust":true,"pagesUsingSizeAdjust":false}';
