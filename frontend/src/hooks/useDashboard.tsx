@@ -48,7 +48,7 @@ export function useDashboard() {
       setIsLoading(true);
       setError(null);
 
-      const response = await fetch("http://localhost:8000/api/dashboard/overview", {
+      const response = await fetch("http://5.78.108.196:8000/api/dashboard/overview", {
         headers: {
           "Authorization": `Bearer ${token}`,
           "Content-Type": "application/json"

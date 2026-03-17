@@ -173,7 +173,7 @@ interface GenesisUIState {
   renameSession: (id: string, title: string) => void;
   deleteSession: (id: string) => void;
   messagesBySession: Record<string, GenesisMessage[]>;
-  sendMessage: (content: string) => Promise<void>;
+  sendMessage: (content: string, imageData?: { base64: string; mediaType: string }) => Promise<void>;
 }
 
 const GenesisUIContext = createContext<GenesisUIState | null>(null);

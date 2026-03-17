@@ -108,7 +108,7 @@ async def create_profile(profile_data: Dict) -> str:
         ID do perfil criado
     """
     profile_id = str(uuid.uuid4())
-    current_time = datetime.now().isoformat()
+    current_time = datetime.now()
 
     pool = await get_db_pool()
     async with pool.acquire() as conn:
@@ -160,8 +160,8 @@ async def get_profile(profile_id: str) -> Optional[Dict]:
                 'goals': json.loads(row['goals']) if row['goals'] else [],
                 'dietary_restrictions': json.loads(row['dietary_restrictions']) if row['dietary_restrictions'] else [],
                 'medical_conditions': json.loads(row['medical_conditions']) if row['medical_conditions'] else [],
-                'created_at': row['created_at'].isoformat() if row['created_at'] else None,
-                'updated_at': row['updated_at'].isoformat() if row['updated_at'] else None
+                'created_at': str(row['created_at']) if row['created_at'] else None,
+                'updated_at': str(row['updated_at']) if row['updated_at'] else None
             }
         return None
 
@@ -175,7 +175,7 @@ async def update_profile(profile_id: str, profile_data: Dict) -> bool:
     Returns:
         True se atualizado com sucesso, False se perfil não encontrado
     """
-    current_time = datetime.now().isoformat()
+    current_time = datetime.now()
 
     pool = await get_db_pool()
     async with pool.acquire() as conn:
@@ -216,7 +216,7 @@ async def list_profiles() -> List[Dict]:
                 'id': row['id'],
                 'name': row['name'],
                 'age': row['age'],
-                'created_at': row['created_at'].isoformat() if row['created_at'] else None
+                'created_at': str(row['created_at']) if row['created_at'] else None
             }
             for row in rows
         ]
@@ -249,7 +249,7 @@ async def add_food_entry(entry_data: Dict) -> str:
         ID da entrada criada
     """
     entry_id = str(uuid.uuid4())
-    current_time = datetime.now().isoformat()
+    current_time = datetime.now()
 
     pool = await get_db_pool()
     async with pool.acquire() as conn:
@@ -309,7 +309,7 @@ async def get_daily_food_entries(user_profile_id: str, date: str) -> List[Dict]:
                 'portion_size': row['portion_size'],
                 'description': row['description'],
                 'entry_method': row['entry_method'],
-                'created_at': row['created_at'].isoformat() if row['created_at'] else None
+                'created_at': str(row['created_at']) if row['created_at'] else None
             }
             for row in rows
         ]

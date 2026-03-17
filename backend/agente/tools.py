@@ -537,12 +537,12 @@ async def add_food_to_diary(
             return "❌ Erro: Nenhum perfil encontrado. Configure seu perfil na aba 'Definir Objetivos' primeiro."
 
         user_profile_id = profiles[0]['id']
-        current_date = datetime.now().date().isoformat()
+        current_date = datetime.now().date()
 
         # Dados da entrada
         entry_data = {
             "user_profile_id": user_profile_id,
-            "date": current_date,
+            "date": current_date.isoformat() if isinstance(current_date, datetime.date) else current_date,
             "meal_type": meal_type,
             "food_name": food_name.strip(),
             "calories": float(calories),
@@ -559,7 +559,7 @@ async def add_food_to_diary(
 
         # Busca resumo atualizado via API
         try:
-            response = requests.get("http://localhost:8000/api/food-diary/summary", timeout=5)
+            response = requests.get("http://127.0.0.1:8000/api/food-diary/summary", timeout=5)
             if response.status_code == 200:
                 summary = response.json()
 
@@ -618,7 +618,7 @@ def get_daily_nutrition_summary() -> str:
         print(f"[DEBUG] Buscando resumo nutricional do dia")
 
         # Busca resumo via API
-        response = requests.get("http://localhost:8000/api/food-diary/summary", timeout=5)
+        response = requests.get("http://127.0.0.1:8000/api/food-diary/summary", timeout=5)
 
         if response.status_code == 200:
             summary = response.json()
@@ -688,7 +688,7 @@ def get_dashboard_overview() -> str:
         print(f"[DEBUG] Buscando overview do dashboard")
 
         # Busca dados do dashboard via API
-        response = requests.get("http://localhost:8000/api/dashboard/overview", timeout=5)
+        response = requests.get("http://127.0.0.1:8000/api/dashboard/overview", timeout=5)
 
         if response.status_code == 200:
             data = response.json()

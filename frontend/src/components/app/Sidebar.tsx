@@ -86,7 +86,7 @@ export function Sidebar({ isMobile = false }: SidebarProps) {
             return (
               <Link
                 key={specialty.href}
-                href={specialty.href}
+                href={specialty.href as any} // eslint-disable-line @typescript-eslint/no-explicit-any
                 onClick={() => {
                   // Cria nova conversa quando muda de especialidade
                   if (pathname !== specialty.href && hasAccess) {
